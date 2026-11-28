@@ -1,10 +1,14 @@
-
 import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
 import heapq
 import time
 import random
+
+from sorting import merge_sort
+from knapsack import knapsack
+from graph import EDGES, create_graph, dijkstra, get_path
+from route import nearest_neighbor, calculate_distance
 
 # ==========================================
 # INTELLICOURIER - MAIN APPLICATION
